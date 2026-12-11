@@ -1,6 +1,6 @@
 # Kuul Privacy Policy
 
-Version 1.0 · In effect from 29 September 2026 · The Mongolian version is the official one. If the two differ, the Mongolian text applies.
+Version 1.1 · In effect from 11 December 2026 · The Mongolian version is the official one. If the two differ, the Mongolian text applies.
 
 This policy explains what personal data Kuul collects, why, who sees it, how long we keep it, and what you can do about it. It follows Mongolia's Law on Personal Data Protection (2021).
 
@@ -13,6 +13,7 @@ The people who run Kuul, from Ulaanbaatar, decide how your data is used and are 
 | Account | School email, display name, birth date, school, faculty, year, study level, language | Signing in, confirming you're a student, showing the right classes, age rules | Until you delete your account, plus 30 days |
 | Profile | Bio | Showing other students who you are | Until you change it or delete your account |
 | Timetable | Your classes, classes you add yourself, notes, colours, which entries are private | Your timetable, joining your class chats, "who's free" with friends | While your account exists |
+| Timetable files | A screenshot, photo, PDF or Excel file of your timetable, when you choose one to scan | Reading your classes from it, so you can check them and add them in one go | We don't keep the file. A note that you scanned one (when, what kind of file, how many classes were read): while your account exists |
 | Friends | Friend requests, friends, people you blocked | Friends, sharing timetables, blocking | While your account exists |
 | Chats | Messages, photos, reactions, the chats you're in | Delivering messages, moderation | 24 months after sending, also after you delete your account (then shown as "Deleted user"). The text and file of a message you delete are cleared within 30 days. Notifications: 90 days |
 | Campus | Alerts and confirmations, lost and found posts and claims, keyword watches. A lost and found post can include private details such as the name on a found card | Campus alerts, returning lost items | Lost and found: deleted with your account. Alerts: kept without your name |
@@ -68,8 +69,8 @@ Kuul asks for each permission the first time a feature needs it. Saying no only 
 
 | Permission | Used for |
 | --- | --- |
-| Photos | Choosing a photo for a chat, a group or a lost and found post |
-| Camera | Taking a photo to send in a chat. The camera opens only when you tap its button |
+| Photos | Choosing a photo for a chat, a group or a lost and found post, or a picture of your timetable to scan |
+| Camera | Taking a photo to send in a chat, or of a printed timetable to scan. The camera opens only when you tap its button |
 | Location (while using the app) | Shake-to-befriend only, to tell which nearby phone shook at the same moment. iPhone may offer "Always", but Kuul never uses location in the background |
 | Motion sensor | Detecting the shake. The readings never leave your phone |
 | Notifications | Telling you about friend requests, messages, confirmed alerts and lost and found matches. You can turn each type off in Settings |
@@ -83,16 +84,19 @@ Kuul asks for each permission the first time a feature needs it. Saying no only 
 | Zoho (ZeptoMail) | USA | Your email address, and the sign-in code or the waitlist email | Sending sign-in and waitlist emails |
 | Resend | USA | Your waitlist email address and the launch email | Sending the one email when Kuul opens to everyone on the waitlist |
 | Apple Push Notification service | USA | The notification's title and text, and a token for your phone | Delivering push notifications to iPhone |
+| Anthropic | USA | Only the timetable file you choose to scan, not your name, email or anything else about you | Reading the classes in the file with its AI model, Claude |
 | Apple App Store, Google Play | USA | What the stores collect when you download the app, under their own policies | Distributing the app |
 
 7.2. We don't use advertising, analytics or crash reporting services. Push notifications on Android (Google) and text messages (SMS) are not used yet. Before we add any new provider, we update this list and ask for your consent again.
 
 7.3. Our agreements with providers limit them to the purpose above and forbid them from using your data for themselves. We remain responsible to you for what they do with it.
 
+7.4. A timetable file goes to Anthropic only when you choose one to scan. Nothing else about you goes with it, and nothing goes if you don't scan. Your consent to data stored abroad (section 3.1) covers it. Anthropic doesn't use the file to train its models and deletes it within 30 days, unless the file breaks Anthropic's usage rules or the law requires keeping it longer. Kuul doesn't keep the file.
+
 ## 8. How long we keep data
 8.1. The table in section 2 lists how long we keep each kind of data.
 
-8.2. When you delete your account, your name, bio and photo are removed at once and you're signed out everywhere. After 30 days we delete the account and everything tied to it: your profile, timetable, friends, blocks, chat memberships, consents, notifications, verification records, uploaded files and lost and found posts.
+8.2. When you delete your account, your name, bio and photo are removed at once and you're signed out everywhere. After 30 days we delete the account and everything tied to it: your profile, timetable, friends, blocks, chat memberships, consents, notifications, verification records, timetable scan notes, uploaded files and lost and found posts.
 
 8.3. Some things stay without your name, because they're part of other people's records or we need them for safety:
 

@@ -1,6 +1,6 @@
 # Kuul Terms of Use
 
-Version 1.1 · In effect from 28 October 2026 · The Mongolian version is the official one. If the two differ, the Mongolian text applies.
+Version 1.2 · In effect from 11 December 2026 · The Mongolian version is the official one. If the two differ, the Mongolian text applies.
 
 ## 1. About these terms
 1.1. Kuul is a timetable app for university students in Mongolia. It has your class timetable, class and friend chats, campus alerts, and lost and found. In these terms, "Kuul" and "we" mean the people who run Kuul, from Ulaanbaatar. If Kuul becomes a company, we'll tell you in the app and update these terms.
@@ -81,6 +81,8 @@ Version 1.1 · In effect from 28 October 2026 · The Mongolian version is the of
 9.2. Timetables include lecturers' names as the schools publish them. Anyone whose data appears in Kuul, a lecturer included, can email hello@kuul.mn and we will remove it.
 
 9.3. If you fix a course in the catalogue, other students may see your correction. We keep a record of who made it.
+
+9.4. Kuul can read your timetable from a screenshot, photo, PDF or Excel file. An AI model (Claude, made by Anthropic) does the reading, so it can get a class wrong or miss one: check what it found before you add it. Scan only your own timetable, or one you have permission to use. How we handle the file is in the Privacy policy (section 7.4).
 
 ## 10. Kuul's rights
 The Kuul name, logo, design and software belong to us. Don't copy, sell or modify the app, and don't use our name or logo to suggest we endorse you.
